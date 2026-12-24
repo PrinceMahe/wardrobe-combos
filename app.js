@@ -4,31 +4,31 @@
 /* ---------- Wardrobe data (from H&M cart, verified 2026-12-24) ---------- */
 const ITEMS = [
   // Tops
-  { id: "tee-white",    cat: "top",    kind: "Tee",    name: "Slim Fit T-Shirt",            color: "White",         hex: "#f2f2ef", formality: 1,   price: 12.99, planned: false },
-  { id: "tee-black",    cat: "top",    kind: "Tee",    name: "Slim Fit T-Shirt",            color: "Black",         hex: "#232323", formality: 1,   price: 12.99, planned: false },
-  { id: "oxford-white", cat: "top",    kind: "Shirt",  name: "Regular Fit Oxford Shirt",    color: "White",         hex: "#f4f4f0", formality: 3,   price: 34.99, planned: false },
-  { id: "oxford-blue",  cat: "top",    kind: "Shirt",  name: "Regular Fit Oxford Shirt",    color: "Light blue",    hex: "#a9c6de", formality: 3,   price: 34.99, planned: false },
-  { id: "stretch-brown",cat: "top",    kind: "Shirt",  name: "Slim-Fit Stretch Shirt",      color: "Dark brown",    hex: "#4e3527", formality: 3,   price: 39.99, planned: false },
-  { id: "cord-green",   cat: "top",    kind: "Shirt",  name: "Regular-Fit Corduroy Shirt",  color: "Dark green",    hex: "#3d4a33", formality: 2.5, price: 34.99, planned: false },
-  { id: "polo-green",   cat: "top",    kind: "Polo",   name: "Regular-Fit Polo Shirt",      color: "Khaki green",   hex: "#5d6647", formality: 2,   price: 24.99, planned: false },
-  { id: "polo-brown",   cat: "top",    kind: "Polo",   name: "Cooling Knit Polo Shirt",     color: "Dark brown",    hex: "#4a362a", formality: 2,   price: 74.99, planned: false },
+  { id: "tee-white",    cat: "top",    kind: "Tee",    name: "Slim Fit T-Shirt",            color: "White",         hex: "#f2f2ef", formality: 1,   price: 12.99, planned: false, img: "img/tee-white.jpg" },
+  { id: "tee-black",    cat: "top",    kind: "Tee",    name: "Slim Fit T-Shirt",            color: "Black",         hex: "#232323", formality: 1,   price: 12.99, planned: false, img: "img/tee-black.jpg" },
+  { id: "oxford-white", cat: "top",    kind: "Shirt",  name: "Regular Fit Oxford Shirt",    color: "White",         hex: "#f4f4f0", formality: 3,   price: 34.99, planned: false, img: "img/oxford-white.jpg" },
+  { id: "oxford-blue",  cat: "top",    kind: "Shirt",  name: "Regular Fit Oxford Shirt",    color: "Light blue",    hex: "#a9c6de", formality: 3,   price: 34.99, planned: false, img: "img/oxford-blue.jpg" },
+  { id: "stretch-brown",cat: "top",    kind: "Shirt",  name: "Slim-Fit Stretch Shirt",      color: "Dark brown",    hex: "#4e3527", formality: 3,   price: 39.99, planned: false, img: "img/stretch-brown.jpg" },
+  { id: "cord-green",   cat: "top",    kind: "Shirt",  name: "Regular-Fit Corduroy Shirt",  color: "Dark green",    hex: "#3d4a33", formality: 2.5, price: 34.99, planned: false, img: "img/cord-green.jpg" },
+  { id: "polo-green",   cat: "top",    kind: "Polo",   name: "Regular-Fit Polo Shirt",      color: "Khaki green",   hex: "#5d6647", formality: 2,   price: 24.99, planned: false, img: "img/polo-green.jpg" },
+  { id: "polo-brown",   cat: "top",    kind: "Polo",   name: "Cooling Knit Polo Shirt",     color: "Dark brown",    hex: "#4a362a", formality: 2,   price: 74.99, planned: false, img: "img/polo-brown.jpg" },
   // Bottoms
-  { id: "jean-light",   cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Light denim",   hex: "#9db8cd", formality: 1,   price: 44.99, planned: false },
-  { id: "jean-black",   cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Black",         hex: "#262626", formality: 1,   price: 44.99, planned: false },
-  { id: "jean-navy",    cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Dark denim",    hex: "#33415c", formality: 1,   price: 44.99, planned: false },
-  { id: "jean-gray",    cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Charcoal denim",hex: "#4b5058", formality: 1,   price: 44.99, planned: false },
-  { id: "cargo-green",  cat: "bottom", kind: "Cargo",  name: "Slim Fit Cargo Trouser",      color: "Khaki green",   hex: "#6a7050", formality: 1.5, price: 44.99, planned: false },
-  { id: "cargo-beige",  cat: "bottom", kind: "Cargo",  name: "Slim Fit Cargo Trouser",      color: "Light beige",   hex: "#d3c6a8", formality: 1.5, price: 44.99, planned: false },
-  { id: "chino-black",  cat: "bottom", kind: "Chinos", name: "Slim-Fit Cotton Chinos",      color: "Black",         hex: "#242424", formality: 2.5, price: 44.99, planned: false },
-  { id: "chino-beige",  cat: "bottom", kind: "Chinos", name: "Slim-Fit Cotton Chinos",      color: "Dark beige",    hex: "#b9a67e", formality: 2.5, price: 44.99, planned: false },
+  { id: "jean-light",   cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Light denim",   hex: "#9db8cd", formality: 1,   price: 44.99, planned: false, img: "img/jean-light.jpg" },
+  { id: "jean-black",   cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Black",         hex: "#262626", formality: 1,   price: 44.99, planned: false, img: "img/jean-black.jpg" },
+  { id: "jean-navy",    cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Dark denim",    hex: "#33415c", formality: 1,   price: 44.99, planned: false, img: "img/jean-navy.jpg" },
+  { id: "jean-gray",    cat: "bottom", kind: "Jeans",  name: "Regular Jeans",               color: "Charcoal denim",hex: "#4b5058", formality: 1,   price: 44.99, planned: false, img: "img/jean-gray.jpg" },
+  { id: "cargo-green",  cat: "bottom", kind: "Cargo",  name: "Slim Fit Cargo Trouser",      color: "Khaki green",   hex: "#6a7050", formality: 1.5, price: 44.99, planned: false, img: "img/cargo-green.jpg" },
+  { id: "cargo-beige",  cat: "bottom", kind: "Cargo",  name: "Slim Fit Cargo Trouser",      color: "Light beige",   hex: "#d3c6a8", formality: 1.5, price: 44.99, planned: false, img: "img/cargo-beige.jpg" },
+  { id: "chino-black",  cat: "bottom", kind: "Chinos", name: "Slim-Fit Cotton Chinos",      color: "Black",         hex: "#242424", formality: 2.5, price: 44.99, planned: false, img: "img/chino-black.jpg" },
+  { id: "chino-beige",  cat: "bottom", kind: "Chinos", name: "Slim-Fit Cotton Chinos",      color: "Dark beige",    hex: "#b9a67e", formality: 2.5, price: 44.99, planned: false, img: "img/chino-beige.jpg" },
   // Shoes (planned purchases)
-  { id: "af1",          cat: "shoe",   kind: "Sneaker",name: "Nike Air Force 1 '07",        color: "White",         hex: "#ececec", formality: 1,   price: 150,  planned: true },
-  { id: "nb530",        cat: "shoe",   kind: "Sneaker",name: "New Balance 530",             color: "Silver gray",   hex: "#b9bcc2", formality: 1,   price: 110,  planned: true },
-  { id: "loafer-brown", cat: "shoe",   kind: "Loafer", name: "Leather Loafers",             color: "Dark brown",    hex: "#513a28", formality: 3,   price: 65,   planned: true },
-  { id: "boot-black",   cat: "shoe",   kind: "Boot",   name: "Chelsea Boots",               color: "Black",         hex: "#212121", formality: 2,   price: 65,   planned: true },
+  { id: "af1",          cat: "shoe",   kind: "Sneaker",name: "Nike Air Force 1 '07",        color: "White",         hex: "#ececec", formality: 1,   price: 150,  planned: true,  img: "img/af1.png" },
+  { id: "nb530",        cat: "shoe",   kind: "Sneaker",name: "New Balance 530",             color: "Silver gray",   hex: "#b9bcc2", formality: 1,   price: 110,  planned: true,  img: "img/nb530.jpg" },
+  { id: "loafer-brown", cat: "shoe",   kind: "Loafer", name: "Leather Loafers",             color: "Dark brown",    hex: "#513a28", formality: 3,   price: 65,   planned: true,  img: "img/loafer.jpg" },
+  { id: "boot-black",   cat: "shoe",   kind: "Boot",   name: "Chelsea Boots",               color: "Black",         hex: "#212121", formality: 2,   price: 65,   planned: true,  img: "img/chelsea.jpg" },
   // Watches (planned)
-  { id: "watch-silver", cat: "watch",  kind: "Watch",  name: "Timex Fairfield",             color: "Silver / white",hex: "#d7dade", formality: 2,   price: 70,   planned: true },
-  { id: "watch-black",  cat: "watch",  kind: "Watch",  name: "Timex Weekender",             color: "Black strap",   hex: "#2b2b2b", formality: 1.5, price: 65,   planned: true },
+  { id: "watch-silver", cat: "watch",  kind: "Watch",  name: "Timex Fairfield",             color: "Silver / white",hex: "#d7dade", formality: 2,   price: 70,   planned: true,  img: "img/fairfield.jpg" },
+  { id: "watch-black",  cat: "watch",  kind: "Watch",  name: "Timex Weekender",             color: "Black strap",   hex: "#2b2b2b", formality: 1.5, price: 65,   planned: true,  img: "img/weekender.png" },
 ];
 
 const EARTH = ["Dark brown", "Khaki green", "Dark green", "Light beige", "Dark beige"];
@@ -151,8 +151,11 @@ function currentList() {
 }
 
 const sw = hex => `<span class="sw" style="background:${hex}"></span>`;
+const pic = (it, cls) =>
+  `<span class="pic ${cls || ""}" style="background:${it.hex}">` +
+  `<img src="${it.img}" alt="${it.color} ${it.name}" loading="lazy" onerror="this.style.display='none'"></span>`;
 const slot = (lab, it) =>
-  `<div class="slot">${sw(it.hex)}<span class="lab">${lab}</span>
+  `<div class="slot">${pic(it)}<span class="lab">${lab}</span>
    <span class="nm">${it.color} ${it.kind.toLowerCase()} <small>· ${it.name}</small></span></div>`;
 
 function render() {
@@ -191,7 +194,7 @@ function render() {
         ${slot("Bottom", c.b)}
         ${slot("Shoes", c.s)}
       </div>
-      <div class="watch-line">⌚ pairs with: <b>${c.watch.color} ${c.watch.name}</b></div>
+      <div class="watch-line">${pic(c.watch, "mini")} pairs with: <b>${c.watch.color} ${c.watch.name}</b></div>
       <div class="why">${why}</div>
       <div class="price-row"><span>outfit cost</span><b>$${c.cost.toFixed(2)}</b></div>
     </article>`;
@@ -207,7 +210,7 @@ function renderLegend() {
     `<div style="grid-column:1/-1;color:var(--dim);font-size:12px;text-transform:uppercase;letter-spacing:.6px;margin-top:6px">${label}</div>` +
     ITEMS.filter(i => i.cat === cat).map(i => `
       <div class="lg ${disabled.has(i.id) ? "off" : ""}" onclick="toggleItem('${i.id}')">
-        ${sw(i.hex)}
+        ${pic(i, "lgpic")}
         <span>${i.color} ${i.kind.toLowerCase()}${i.planned ? '<span class="tag">planned</span>' : ""}</span>
         <span class="cat">$${i.price}</span>
       </div>`).join("")

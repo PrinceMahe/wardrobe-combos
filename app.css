@@ -77,6 +77,15 @@ select {
   width: 30px; height: 30px; border-radius: 50%; flex: 0 0 30px;
   border: 2px solid rgba(255,255,255,.18); box-shadow: inset 0 0 6px rgba(0,0,0,.25);
 }
+/* product photo thumbnails (hex shows as fallback behind the img) */
+.pic {
+  width: 44px; height: 44px; flex: 0 0 44px; border-radius: 9px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.14); display: inline-flex;
+  align-items: center; justify-content: center; position: relative;
+}
+.pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pic.mini { width: 22px; height: 22px; flex: 0 0 22px; border-radius: 6px; vertical-align: middle; margin-right: 4px; }
+.lgpic { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 7px; }
 .slot .lab { font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: .5px; width: 52px; flex: 0 0 52px; }
 .slot .nm { font-size: 14px; color: var(--txt); }
 .slot .nm small { color: var(--dim); }
@@ -111,7 +120,6 @@ select {
   font-size: 13.5px; user-select: none;
 }
 .lg.off { opacity: .4; text-decoration: line-through; }
-.lg .sw { width: 20px; height: 20px; flex: 0 0 20px; }
 .lg .cat { margin-left: auto; font-size: 11px; color: var(--dim); text-transform: uppercase; }
 .lg .tag { font-size: 10px; background: #3a2b1d; color: #fbbf24; border-radius: 4px; padding: 1px 5px; margin-left: 4px; }
 
