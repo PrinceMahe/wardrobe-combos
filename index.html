@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wardrobe Combos</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Wardrobe <span class="accent">Combos</span></h1>
+  <p class="sub" id="subline">Loading your wardrobe…</p>
+</header>
+
+<section class="controls" id="controls">
+  <div class="chips" id="chips">
+    <button class="chip active" data-occ="all">All</button>
+    <button class="chip" data-occ="Casual">Casual</button>
+    <button class="chip" data-occ="Smart-casual">Smart-casual</button>
+    <button class="chip" data-occ="Dressy">Dressy</button>
+    <button class="chip" data-occ="fav">★ Favorites</button>
+  </div>
+  <div class="ctrl-row">
+    <button class="btn" id="shuffleBtn">🔀 Shuffle</button>
+    <button class="btn" id="surpriseBtn">🎲 Surprise me</button>
+    <label class="sortlbl">Sort
+      <select id="sortSel">
+        <option value="score">Best match</option>
+        <option value="random">Random</option>
+        <option value="top">By top</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+<main class="grid" id="grid"></main>
+<div class="more-wrap"><button class="btn big" id="moreBtn">Show more</button></div>
+<p class="empty" id="empty" hidden>No outfits match this filter yet.</p>
+
+<details class="wardrobe" id="wardrobe">
+  <summary>👗 Your wardrobe — <span id="itemCount"></span> items <em>(untick anything you don't own yet)</em></summary>
+  <div class="legend" id="legend"></div>
+</details>
+
+<footer>
+  <p>Built from your H&amp;M cart (16 pieces) + planned shoes &amp; watches. Toggles &amp; favorites save on this device only.</p>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
